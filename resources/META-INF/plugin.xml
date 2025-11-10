@@ -1,0 +1,26 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+	<id>dislexic</id>
+	<version>1.0.0</version>
+
+	<name>dislexic Theme</name>
+	<category>UI</category>
+
+	<vendor url="https://speedylom.ddns.net">SpeedyLom</vendor>
+
+	<idea-version since-build="251"/>
+
+	<description><![CDATA[
+        A brightly coloured theme set on a light red background for dyslexics (with optional astigmatism).
+    ]]></description>
+
+	<change-notes><![CDATA[
+        Initial release of the theme.
+    ]]></change-notes>
+
+	<depends>com.intellij.modules.platform</depends>
+
+	<extensions defaultExtensionNs="com.intellij">
+		<themeProvider id="dislexic" path="/theme/dislexic.theme.json"/>
+	</extensions>
+</idea-plugin>
